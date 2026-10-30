@@ -40,10 +40,6 @@
 
 [![Swagger](https://img.shields.io/badge/Swagger-85EA2D?logo=swagger&logoColor=black)](https://swagger.io/)
 
-<!-- Testing -->
-
-[![Vitest](https://img.shields.io/badge/Vitest-6E00FF?logo=vitest&logoColor=white)](https://vitest.dev/)
-
 ---
 
 A production-ready, TypeScript-powered Node.js backend built with Fastify, JWT authentication, MongoDB, Swagger API docs, and clustered worker support.
